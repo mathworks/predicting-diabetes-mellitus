@@ -1,3 +1,9 @@
+**Official WiDS experiment** · [Training, evaluation and inference](WIDS.md)
+
+**Timestamped eICU benchmark** · [Timestamped glucose results and instructions](GLUCOSE.md)
+
+**MATLAB ICU experiment** · [Run the solution](SOLUTION.md) · [Five-minute presentation](TALK.md) · [Results](evidence/results.csv)
+
 <td>
 <img src="/Images/Hackathons Banner.jpg" style="width:1275px;height:158.25px">
 </td>

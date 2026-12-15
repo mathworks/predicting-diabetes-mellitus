@@ -1,0 +1,5 @@
+ts	phase	decision	why	evidence	result
+2026-12-15T05:31:00Z	data	Benchmark independently on eICU	Kaggle restricts reuse to WiDS	https://www.kaggle.com/competitions/widsdatathon2021/rules	Official training pending authorization
+2026-12-15T05:53:00Z	design	Use base MATLAB for all models	Deep Learning Toolbox absent	fitNet.m	CPU training completed
+2026-12-15T05:55:00Z	analysis	Add a monitoring ablation	Glucose removal changed ranking	evidence/results.csv	Raw 0.811 versus routine 0.716
+2026-12-15T05:58:00Z	check	Replay saved models	Detect feature or cutoff drift	verifyICU.m	Passed

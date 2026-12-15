@@ -1,0 +1,8 @@
+.DS_Store
+data/
+*.csv
+*.mat
+*.zip
+*.asv
+runs/
+!evidence/*.csv
